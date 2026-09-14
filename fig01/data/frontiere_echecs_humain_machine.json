@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "titre": "Points-frontière : meilleure performance humaine et machine aux échecs au fil du temps",
+    "description": "Records successifs (enveloppe supérieure) des deux séries, frontiere_humaine et frontiere_machine. Seule exception : le dernier point humain (2026) prolonge la série au niveau courant, inférieur au record de 2014.",
+    "date_generation": "2026-06-23",
+    "definition_frontiere": "Chaque point dépasse toutes les valeurs antérieures de sa série, à une exception près : le point humain de 2026 (2823) n'est pas un record mais le niveau courant du n°1 mondial, ajouté pour montrer que la frontière humaine plafonne.",
+    "avertissements": [
+      "Côté humain : estimation Kaufman (qualité absolue) tant qu'il n'existe pas de FIDE, puis FIDE réel à partir de 1971. Raccord continu car l'échelle Kaufman est calibrée sur le FIDE.",
+      "Côté machine : USCF (tournois humains) ≤1989, estimation pour Deep Blue et AlphaZero, CCRL (moteur c. moteur) ≥2007 — trois échelles distinctes.",
+      "Les échelles humaine (FIDE/Kaufman, max 2882) et machine (CCRL, jusqu'à 3653) ne sont PAS directement comparables. Qualitativement, la machine rejoint le sommet humain vers 1997 (Deep Blue) et le dépasse nettement dès 2007 (Rybka).",
+      "Le record humain (Carlsen, 2882 en 2014) n'est plus le niveau courant : le dernier point de la série (2823 en 2026) est en dessous. Le dernier segment de la frontière humaine est donc descendant."
+    ],
+    "sources": {
+      "Kaufman 2023": "Larry Kaufman, « Accuracy, Ratings, and GOATs », Chess.com, 2023 — https://www.chess.com/article/view/chess-accuracy-ratings-goat",
+      "FIDE": "Fédération internationale des échecs (FIDE), listes de classement officielles — https://ratings.fide.com",
+      "CCRL": "Computer Chess Rating Lists (CCRL), liste 40/15 — https://computerchess.org.uk/ccrl/",
+      "Wikipedia — Computer chess": "« Computer chess », Wikipedia — https://en.wikipedia.org/wiki/Computer_chess",
+      "Wikipedia — Deep Blue": "« Deep Blue (chess computer) », Wikipedia — https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+      "Silver et al. 2018": "David Silver et al., « A general reinforcement learning algorithm that masters chess, shogi and Go through self-play », Science 362(6419), 2018 (arXiv:1712.01815)"
+    }
+  },
+  "frontiere_humaine": [
+    {
+      "periode": "1834",
+      "nom": "Louis de La Bourdonnais",
+      "elo": 1859,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1843-1851",
+      "nom": "Howard Staunton",
+      "elo": 1976,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1857-1859",
+      "nom": "Paul Morphy",
+      "elo": 2411,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1872-1886",
+      "nom": "Wilhelm Steinitz",
+      "elo": 2458,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1897-1898",
+      "nom": "Harry Pillsbury",
+      "elo": 2554,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1907-1914",
+      "nom": "Emanuel Lasker",
+      "elo": 2596,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1921-1931",
+      "nom": "José Raúl Capablanca",
+      "elo": 2619,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1927-1934",
+      "nom": "Alexander Alekhine",
+      "elo": 2648,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1932-1949",
+      "nom": "Reuben Fine",
+      "elo": 2651,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1948-1955",
+      "nom": "Mikhail Botvinnik",
+      "elo": 2659,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1953-1957",
+      "nom": "Vassily Smyslov",
+      "elo": 2687,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1958-1960",
+      "nom": "Mikhail Tal",
+      "elo": 2711,
+      "type": "estimation",
+      "source": "Kaufman 2023"
+    },
+    {
+      "periode": "1972",
+      "nom": "Bobby Fischer",
+      "elo": 2785,
+      "type": "réel",
+      "source": "FIDE"
+    },
+    {
+      "periode": "1990",
+      "nom": "Garry Kasparov",
+      "elo": 2800,
+      "type": "réel",
+      "source": "FIDE"
+    },
+    {
+      "periode": "1999",
+      "nom": "Garry Kasparov",
+      "elo": 2851,
+      "type": "réel",
+      "source": "FIDE"
+    },
+    {
+      "periode": "2014",
+      "nom": "Magnus Carlsen",
+      "elo": 2882,
+      "type": "réel",
+      "source": "FIDE"
+    },
+    {
+      "periode": "2026",
+      "nom": "Magnus Carlsen",
+      "elo": 2823,
+      "type": "réel",
+      "source": "FIDE",
+      "note": "Niveau courant du n°1 mondial, PAS un record : la valeur est inférieure au pic de 2882 (2014). Prolonge la série pour montrer que la frontière humaine a cessé de progresser."
+    }
+  ],
+  "frontiere_machine": [
+    {
+      "annee": 1951,
+      "nom": "Turochamp (A. Turing / D. Champernowne)",
+      "elo": 800,
+      "type": "estimé",
+      "echelle": "—",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1957,
+      "nom": "Programme de Bernstein (IBM 704)",
+      "elo": 1000,
+      "type": "estimé",
+      "echelle": "—",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1967,
+      "nom": "Mac Hack VI (R. Greenblatt)",
+      "elo": 1400,
+      "type": "mesuré",
+      "echelle": "USCF",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1978,
+      "nom": "Chess 4.7 (Northwestern)",
+      "elo": 2050,
+      "type": "mesuré",
+      "echelle": "USCF",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1983,
+      "nom": "Belle (K. Thompson)",
+      "elo": 2200,
+      "type": "mesuré",
+      "echelle": "USCF",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1989,
+      "nom": "Deep Thought",
+      "elo": 2500,
+      "type": "mesuré",
+      "echelle": "USCF",
+      "source": "Wikipedia — Computer chess"
+    },
+    {
+      "annee": 1997,
+      "nom": "Deep Blue (IBM)",
+      "elo": 2800,
+      "type": "estimé",
+      "echelle": "—",
+      "source": "Wikipedia — Deep Blue"
+    },
+    {
+      "annee": 2007,
+      "nom": "Rybka",
+      "elo": 3000,
+      "type": "mesuré",
+      "echelle": "CCRL",
+      "source": "CCRL"
+    },
+    {
+      "annee": 2011,
+      "nom": "Houdini",
+      "elo": 3200,
+      "type": "mesuré",
+      "echelle": "CCRL",
+      "source": "CCRL"
+    },
+    {
+      "annee": 2014,
+      "nom": "Stockfish / Komodo",
+      "elo": 3300,
+      "type": "mesuré",
+      "echelle": "CCRL",
+      "source": "CCRL"
+    },
+    {
+      "annee": 2017,
+      "nom": "AlphaZero (DeepMind)",
+      "elo": 3450,
+      "type": "estimé",
+      "echelle": "—",
+      "source": "Silver et al. 2018"
+    },
+    {
+      "annee": 2020,
+      "nom": "Stockfish 12 (NNUE)",
+      "elo": 3500,
+      "type": "mesuré",
+      "echelle": "CCRL",
+      "source": "CCRL"
+    },
+    {
+      "annee": 2024,
+      "nom": "Stockfish 16/17",
+      "elo": 3620,
+      "type": "mesuré",
+      "echelle": "CCRL",
+      "source": "CCRL"
+    },
+    {
+      "annee": 2026,
+      "nom": "Stockfish 18",
+      "elo": 3653,
+      "type": "mesuré",
+      "echelle": "CCRL (40/15)",
+      "source": "CCRL"
+    }
+  ]
+}

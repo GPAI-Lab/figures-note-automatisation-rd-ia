@@ -1,0 +1,12 @@
+{
+  "description": "Trajectoires de la part des taches automatisees, modele GATE (Epoch AI), scenario p75.",
+  "year_zero": 2026,
+  "initial_automation_pct": 10.2609075103543,
+  "year_100pct_standard": 2038.2,
+  "year_100pct_rsi": 2032.7,
+  "rsi_trigger": {
+    "year": 2028.8,
+    "automation_pct": 38.58206700682478
+  },
+  "note": "Le mecanisme RSI (automatisation de la R&D en IA) est declenche a 10^31.5 eFLOP."
+}

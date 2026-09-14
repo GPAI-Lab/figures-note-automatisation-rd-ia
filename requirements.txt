@@ -1,0 +1,5 @@
+# Versions exactes utilisées pour générer les PNG publiés (Python 3.9.6).
+# Le rendu est visuellement identique avec toute version récente ; en revanche
+# la reproduction *pixel à pixel* des PNG du dépôt suppose ces versions-ci.
+numpy==2.0.2
+matplotlib==3.9.4

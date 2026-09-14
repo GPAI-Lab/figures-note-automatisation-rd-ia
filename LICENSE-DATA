@@ -1,0 +1,56 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 GPAI Policy Lab
+
+Ce fichier couvre les DONNÉES et les FIGURES de ce dépôt :
+
+  - les jeux de données des dossiers `fig*/data/` ;
+  - les figures elles-mêmes (fichiers `.png` et `.svg`).
+
+Le CODE (scripts Python) est couvert séparément par la licence MIT : voir le
+fichier LICENSE.
+
+VOUS ÊTES AUTORISÉ À :
+
+  - Partager — copier, distribuer et communiquer ces éléments par tous moyens
+    et sous tous formats ;
+  - Adapter — remixer, transformer et créer à partir de ces éléments, pour
+    toute utilisation, y compris commerciale.
+
+SELON LA CONDITION SUIVANTE :
+
+  - Attribution — vous devez créditer l'œuvre, intégrer un lien vers la licence
+    et indiquer si des modifications ont été effectuées. Vous devez indiquer
+    ces informations par tous les moyens raisonnables, sans toutefois suggérer
+    que le titulaire vous soutient ou soutient la façon dont vous avez utilisé
+    son œuvre.
+
+    Attribution suggérée :
+      « Figure : GPAI Policy Lab, CC BY 4.0 — gpaipolicylab.org »
+
+Le texte intégral et juridiquement contraignant de la licence est disponible à :
+
+  https://creativecommons.org/licenses/by/4.0/legalcode.fr   (français)
+  https://creativecommons.org/licenses/by/4.0/legalcode      (anglais)
+
+Résumé lisible : https://creativecommons.org/licenses/by/4.0/deed.fr
+
+AVERTISSEMENT SUR LES ŒUVRES DE TIERS
+
+Cette licence porte sur le travail original de GPAI Policy Lab : les scripts,
+les figures, et la mise en forme des données publiées ici. Elle ne porte pas et
+ne peut pas porter sur les modèles tiers dont ces données sont dérivées, ni sur
+les sources externes citées :
+
+  - le calculateur AI-futures (modèle AIF), dont le code a été transmis à titre
+    privé et n'est pas redistribué ici ;
+  - le modèle SIE de Davidson & Houlden
+    (https://github.com/thoulden/Accelerated_AI_Progress) ;
+  - le modèle GATE d'Epoch AI (https://epoch.ai/gate) ;
+  - les classements ELO tiers utilisés par la figure 1 (FIDE, CCRL, Kaufman
+    2023, Silver et al. 2018), dont les sources sont créditées dans
+    `fig01/README.md`.
+
+Seules les SORTIES de simulation sont publiées ici, jamais le code de ces
+modèles. Toute réutilisation de ces sorties doit également créditer le modèle
+d'origine.
