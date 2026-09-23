@@ -11,7 +11,7 @@ au dénominateur mais jamais au numérateur (parts rapportées aux 1000).
 ## Reproduire
 
 ```bash
-python generate_graph.py    # -> fig08_part_avant_2030_sar.png
+python generate_graph.py    # -> fig08_part_avant_2030_sar.png et .svg
 ```
 
 ## Données

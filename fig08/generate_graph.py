@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Figure 8 — Part des trajectoires atteignant la borne AGI-SC avant 2030.
 
-Lit les données de data/, écrit fig08_part_avant_2030_sar.png. Méthode et provenance : README.md.
+Lit les données de data/, écrit fig08_part_avant_2030_sar.png et .svg. Méthode et provenance : README.md.
 """
 
 import csv
@@ -33,6 +33,7 @@ CORPS = dict(axe=18, graduation=16, categorie=16, legende=16, annotation=16,
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 plt.rcParams["pdf.fonttype"] = 42
+plt.rcParams["svg.hashsalt"] = "fig08"   # identifiants SVG stables
 
 
 def _pt(fig, role):
@@ -143,12 +144,15 @@ def render_part(series, out):
                   linespacing=1.4)
 
     _credit(fig)
+    svg = out.with_suffix(".svg")
     fig.savefig(out, dpi=150, bbox_inches="tight", facecolor=C_BG)
+    fig.savefig(svg, bbox_inches="tight", facecolor=C_BG,
+                metadata={"Date": None})
     plt.close(fig)
-    print(f"\n[{out.name}]  seuil {SEUIL:.0f}")
+    print(f"\n[{out.name}, {svg.name}]  seuil {SEUIL:.0f}")
     for nom, p, (k, n) in zip(noms, parts, effectifs):
         print(f"  {nom:<34}{_pct(p, 1):>9}   ({k} / {n})")
-    print(f"Graphique enregistré : {out.name}")
+    print(f"Graphiques enregistrés : {out.name}, {svg.name}")
 
 
 def main():
