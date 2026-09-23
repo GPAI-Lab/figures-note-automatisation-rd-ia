@@ -17,17 +17,10 @@ import matplotlib.pyplot as plt
 
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
-BLEU_NUIT   = "#050a14"
-BLEU_ENCRE  = "#040f21"
 BLEU_TEXTE  = "#031b3d"
-BLEU_BOITE  = "#02274b"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
-FOND_APLAT  = "#eff3f7"
 GRILLE      = "#c6d6e6"
 ROUGE       = "#f04135"
-ROUGE_PALE  = "#f4cccc"
-BLEU_MOYEN  = "#1b56a2"
 BLEU_SOMBRE = "#0d3870"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"

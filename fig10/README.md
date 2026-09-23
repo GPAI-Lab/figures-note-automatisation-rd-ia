@@ -5,14 +5,10 @@ AIF, en multiplicateur par rapport au chercheur moyen (échelle log ; l'unité d
 modèle fixe la moyenne des chercheurs humains à 1) : les 1000 trajectoires
 sont découpées en trois groupes par terciles sur la pente du paramètre de
 progression du taste (p33 ≈ 1,42 et p66 ≈ 2,84 SD par année de progrès au
-rythme d'ancrage — ce paramètre n'est pas exprimé par OOM de compute
-effectif), et chaque courbe est la médiane de son groupe. Deux repères : le meilleur chercheur humain (×3,35,
-médiane sur les 1000 tirages du taste à 3,09 σ dans cette unité — le chercheur
-médian valant lui ×0,73 à ×0,99 selon le tirage, le rapport meilleur/médian
-`median_to_top_taste_multiplier`, ×3,65 en médiane, ne se lit pas directement
-sur l'axe) et la bande AGI-SC, qui représente la distribution des seuils
-TED-AI (le niveau exigé varie d'une trajectoire à l'autre, d'où un intervalle
-p25–p75).
+rythme d'ancrage, et non par OOM de compute effectif), et chaque courbe est
+la médiane de son groupe. Deux repères : le meilleur chercheur humain (×3,35,
+médiane sur les 1000 tirages du taste à 3,09 σ) et la bande AGI-SC, intervalle
+p25–p75 des seuils TED-AI (le niveau exigé varie d'une trajectoire à l'autre).
 
 ![Figure 10](fig10_taste_absolute.png)
 

@@ -3,8 +3,7 @@
 Probabilité que l'accélération maximale du progrès sur une fenêtre glissante de
 12 mois atteigne au moins ×N, sous le modèle SIE tel que publié (Cobb-Douglas,
 σ = 1, calcul figé). ×5 signifie que cinq années de progrès au rythme récent
-sont comprimées en douze mois. Le script calcule chaque barre comme la fraction
-des 1000 trajectoires du npz dont l'accélération maximale atteint le seuil ×N.
+sont comprimées en douze mois.
 
 ![Figure 14](fig14_acceleration_sie_initial.png)
 

@@ -20,16 +20,13 @@ python generate_graph.py    # -> fig05_accel_max_aif_sie.png
 
 - `data/mc_eli_effective_compute.npz` — run AIF de référence (1000 trajectoires,
   graine 42) : `times` (1831 pas, 2017→2200), `effective_compute` (1000×1831,
-  OOM), `sample_id` (identifiant de tirage de chaque ligne ; les lignes ne
-  sont pas dans l'ordre des identifiants, ce champ permet le recoupement avec
-  les autres fichiers AIF du dépôt).
+  OOM), `sample_id` (identifiant de tirage de chaque ligne).
 - `data/davidson_sie_times_months.npz` — 1000 trajectoires SIE générées avec le
   code public (paramètres par défaut, graine NumPy 42) : `times_months`
   (1000×125, paddée en NaN), `lengths`, `software_contribution` (0,5), `seed`.
 
 Valeurs clés : médianes +104 % (AIF) et +331 % (SIE). Sur le run AIF,
-18 trajectoires divergent numériquement : médiane et percentiles y sont
-insensibles, moyenne et p99 seraient inutilisables.
+18 trajectoires divergent numériquement, sans effet sur les percentiles tracés.
 
 ## Source
 

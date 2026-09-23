@@ -65,7 +65,6 @@ configuration).
 | `main.labor_force_init` | 3.4e+09 |
 | `main.software_init` | 1 |
 | `main.capital_init` | 4.5e+14 |
-| `main.labor_reallocation_friction` | 0 |
 | `labor.pop_growth` | 0.0025 |
 | `production.alpha` | 0.35 |
 | `production.delta` | 0 |

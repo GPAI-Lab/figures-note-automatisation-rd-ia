@@ -14,18 +14,10 @@ from matplotlib.patches import Rectangle
 
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
-BLEU_NUIT   = "#050a14"
-BLEU_ENCRE  = "#040f21"
 BLEU_TEXTE  = "#031b3d"
 BLEU_BOITE  = "#02274b"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
-FOND_APLAT  = "#eff3f7"
 GRILLE      = "#c6d6e6"
-ROUGE       = "#f04135"
-ROUGE_PALE  = "#f4cccc"
-BLEU_MOYEN  = "#1b56a2"
-BLEU_SOMBRE = "#0d3870"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"
 
@@ -62,31 +54,11 @@ def _style_axes(ax, grille="both", categoriel=None):
         ax.tick_params(axis=categoriel, length=0)
 
 
-def _style_legend(ax, *args, **kwargs):
-    kwargs.setdefault("fontsize", _pt(ax.figure, "legende"))
-    kwargs.setdefault("framealpha", 0.92)
-    kwargs.setdefault("edgecolor", GRILLE)
-    kwargs.setdefault("facecolor", FOND)
-    kwargs.setdefault("labelcolor", ENCRE)
-    kwargs.setdefault("borderpad", 0.8)
-    kwargs.setdefault("handletextpad", 0.9)
-    return ax.legend(*args, **kwargs)
-
-
 def _credit(fig):
     for x, txt, ha in ((0.005, "gpaipolicylab.org", "left"),
                        (0.995, "© 2026 GPAI Policy Lab", "right")):
         fig.text(x, 0.005, txt, ha=ha, va="bottom", fontsize=_pt(fig, "credit"),
                  color=CREDIT_INK, zorder=10)
-
-
-def _fr(x, decimales=1):
-    return f"{x:.{decimales}f}".replace(".", ",")
-
-
-def _pct(x, decimales=0, signe=False):
-    s = f"{x:+.{decimales}f}" if signe else f"{x:.{decimales}f}"
-    return s.replace(".", ",") + "\u202f%"
 
 
 def _mm_yyyy(t):
@@ -121,11 +93,10 @@ def clip(x):
 def main():
     rows = json.load(open(DATA / "taste_freeze_results_sdnative_mc_eli.json"))
 
-    # BASELINE : 2100+ (jamais franchi ou après 2100) écrasé sur SENT.
-    t_base = np.array([clip(r.get("t_ted_base")) for r in rows])
-    # GELÉ : t_frozen si dispo, sinon (baseline jamais franchie -> pas de gel calculé) SENT.
-    t_cf = np.array([clip(r["t_frozen"]) if r.get("t_frozen") is not None else SENT
-                     for r in rows])
+    # Non franchi avant 2100 -> SENT. Sans `t_frozen` : baseline jamais franchie,
+    # gel non calculé.
+    t_base = np.array([clip(r["t_ted_base"]) for r in rows])
+    t_cf = np.array([clip(r.get("t_frozen")) for r in rows])
 
     fig, ax = plt.subplots(figsize=(13, 5), dpi=150)
     fig.subplots_adjust(left=0.245, right=0.985, top=0.95, bottom=0.26)

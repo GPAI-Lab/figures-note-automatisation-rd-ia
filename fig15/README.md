@@ -35,7 +35,7 @@ python generate_graph.py    # -> fig15_acceleration_cd_vs_ces.png
 
 Valeurs clés : la part de trajectoires au-delà de ×5 passe d'environ 50 % à
 20 % en CES, aucune au-delà de ×10 ; en CES à calcul croissant, 67 % ≥ ×2 et
-48 % ≥ ×3.
+48,5 % ≥ ×3.
 
 ## Source
 

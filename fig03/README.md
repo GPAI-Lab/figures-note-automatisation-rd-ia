@@ -22,9 +22,6 @@ python generate_graph.py    # -> fig03_radars_trajectoire.png
   racine) : série (année, compute effectif en OOM), dates et compute effectif
   des jalons, pente du taste par OOM et paramètre d'ancrage du taste.
 
-Valeurs clés : dates des jalons — AC nov. 2029,
-SAR juil. 2030, AGI-SC mars 2031.
-
 ## Source
 
 Calculateur AI-futures (modèle AIF), code transmis à titre privé — mécanisme

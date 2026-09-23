@@ -5,7 +5,7 @@ Copyright (c) 2026 GPAI Policy Lab
 Ce fichier couvre les DONNÉES et les FIGURES de ce dépôt :
 
   - les jeux de données des dossiers `fig*/data/` ;
-  - les figures elles-mêmes (fichiers `.png` et `.svg`).
+  - les figures elles-mêmes (fichiers `.png`).
 
 Le CODE (scripts Python) est couvert séparément par la licence MIT : voir le
 fichier LICENSE.

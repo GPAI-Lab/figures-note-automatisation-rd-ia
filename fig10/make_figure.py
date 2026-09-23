@@ -12,18 +12,13 @@ import matplotlib.pyplot as plt
 
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
-BLEU_NUIT   = "#050a14"
-BLEU_ENCRE  = "#040f21"
 BLEU_TEXTE  = "#031b3d"
 BLEU_BOITE  = "#02274b"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
-FOND_APLAT  = "#eff3f7"
 GRILLE      = "#c6d6e6"
 ROUGE       = "#f04135"
 ROUGE_PALE  = "#f4cccc"
 BLEU_MOYEN  = "#1b56a2"
-BLEU_SOMBRE = "#0d3870"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"
 
@@ -77,19 +72,6 @@ def _credit(fig):
         fig.text(x, 0.005, txt, ha=ha, va="bottom", fontsize=_pt(fig, "credit"),
                  color=CREDIT_INK, zorder=10)
 
-
-def _fr(x, decimales=1):
-    return f"{x:.{decimales}f}".replace(".", ",")
-
-
-def _pct(x, decimales=0, signe=False):
-    s = f"{x:+.{decimales}f}" if signe else f"{x:.{decimales}f}"
-    return s.replace(".", ",") + "\u202f%"
-
-
-def _mm_yyyy(t):
-    mois = int(round(t * 12))
-    return f"{mois % 12 + 1:02d}/{mois // 12}"
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data" / "taste_mceli.npz"

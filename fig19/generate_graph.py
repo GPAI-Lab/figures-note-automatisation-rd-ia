@@ -15,18 +15,10 @@ import matplotlib.pyplot as plt
 
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
-BLEU_NUIT   = "#050a14"
-BLEU_ENCRE  = "#040f21"
 BLEU_TEXTE  = "#031b3d"
 BLEU_BOITE  = "#02274b"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
-FOND_APLAT  = "#eff3f7"
 GRILLE      = "#c6d6e6"
-ROUGE       = "#f04135"
-ROUGE_PALE  = "#f4cccc"
-BLEU_MOYEN  = "#1b56a2"
-BLEU_SOMBRE = "#0d3870"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"
 
@@ -90,11 +82,6 @@ def _pct(x, decimales=0, signe=False):
     return s.replace(".", ",") + "\u202f%"
 
 
-def _mm_yyyy(t):
-    mois = int(round(t * 12))
-    return f"{mois % 12 + 1:02d}/{mois // 12}"
-
-
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 
@@ -114,7 +101,7 @@ CATEGORIES = [
 
 
 def charge(fichier):
-    """Trajectoire gelée d'un run GATE : années, parts, automatisation."""
+    """Trajectoire d'un run GATE : années, automatisation, parts."""
     annees, automatisation, parts = [], [], {}
     with (DATA / fichier).open() as f:
         for ligne in csv.DictReader(f):
@@ -139,7 +126,7 @@ def trace(fichier, sortie):
     atteint = annees[automatisation >= 100.0]
     an_100 = float(atteint[0]) if atteint.size else None
 
-    print(f"Run médian GATE v6 | {annees[0]:.0f}–{annees[-1]:.0f}, "
+    print(f"Run GATE v6 à paramètres médians | {annees[0]:.0f}–{annees[-1]:.0f}, "
           f"pas de {_fr(annees[1] - annees[0], 1)} an, {len(annees)} points")
     if an_100 is not None:
         i = int(np.argmax(annees >= an_100))

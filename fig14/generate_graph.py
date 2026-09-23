@@ -15,18 +15,10 @@ from matplotlib.patches import Rectangle
 
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
-BLEU_NUIT   = "#050a14"
 BLEU_ENCRE  = "#040f21"
 BLEU_TEXTE  = "#031b3d"
-BLEU_BOITE  = "#02274b"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
-FOND_APLAT  = "#eff3f7"
 GRILLE      = "#c6d6e6"
-ROUGE       = "#f04135"
-ROUGE_PALE  = "#f4cccc"
-BLEU_MOYEN  = "#1b56a2"
-BLEU_SOMBRE = "#0d3870"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"
 
@@ -90,11 +82,6 @@ def _pct(x, decimales=0, signe=False):
     return s.replace(".", ",") + "\u202f%"
 
 
-def _mm_yyyy(t):
-    mois = int(round(t * 12))
-    return f"{mois % 12 + 1:02d}/{mois // 12}"
-
-
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 
@@ -108,7 +95,7 @@ LABEL = "Modèle SIE initial (Cobb-Douglas, calcul figé)"
 
 
 def charge():
-    """La série tracée, prise dans les accélérations gelées."""
+    """La série tracée et les métadonnées du npz."""
     z = np.load(DATA / "acceleration_max_12m.npz")
     meta = dict(n=int(z["n"]), seed=int(z["seed"]),
                 yardstick=float(z["yardstick"]))

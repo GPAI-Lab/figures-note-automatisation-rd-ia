@@ -3,3 +3,4 @@
 # la reproduction *pixel à pixel* des PNG du dépôt suppose ces versions-ci.
 numpy==2.0.2
 matplotlib==3.9.4
+scipy==1.13.1      # uniquement pour fig15/moteur/

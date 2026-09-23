@@ -27,7 +27,7 @@ généré avec scipy 1.13.1).
 
 Intégration en temps continu (RK45) là où l'original itère par doublements
 discrets ; reproduit l'original à environ quatre points près aux seuils élevés
-(README de `fig14`). Deux choix : (1) l'évolution de g_S est la **limite
+(README de `fig14`). Deux correctifs : (1) l'évolution de g_S est la **limite
 continue exacte** de la récurrence de Davidson,
 `dg_S/dt = g_S · [p_eff·(1 − 1/r_eff)·g_S + λ·(1 − α_eff)·g_C]` ;
 (2) p_eff·(1 − 1/r_eff) est évalué sous la forme algébrique **p_eff − β/D**,
