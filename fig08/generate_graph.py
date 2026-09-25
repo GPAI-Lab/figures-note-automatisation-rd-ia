@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 8 — Part des trajectoires atteignant la borne AGI-SC avant 2030.
+"""Figure 8. Part des trajectoires atteignant la borne AGI-SC avant 2030.
 
 Lit les données de data/, écrit fig08_part_avant_2030_sar.png et .svg. Méthode et provenance : README.md.
 """

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 20 — Répartition de la production mondiale (GATE, croyances conservatrices).
+"""Figure 20. Répartition de la production mondiale (GATE, croyances conservatrices).
 
 Lit les données de data/, écrit fig20_croyances_conservatrices.png. Méthode et provenance : README.md.
 """

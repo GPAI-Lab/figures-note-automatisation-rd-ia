@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 12 — Automatisation de l'économie : GATE standard vs R&D en IA automatisée.
+"""Figure 12. Automatisation de l'économie : GATE standard vs R&D en IA automatisée.
 
 Lit les données de data/, écrit fig12_gate_rsi.png. Méthode et provenance : README.md.
 """

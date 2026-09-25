@@ -1,4 +1,4 @@
-# Figure 3 — Radars de capacités posés sur une trajectoire de R&D en IA
+# Figure 3. Radars de capacités posés sur une trajectoire de R&D en IA
 
 Trajectoire du run AIF de référence à paramètres médians (préset Eli 04/26 ;
 chaque paramètre échantillonné est fixé au quantile 0,5 de sa loi marginale,
@@ -17,12 +17,12 @@ python generate_graph.py    # -> fig03_radars_trajectoire.png
 
 ## Données
 
-- `data/mc_eli_median_trajectory.json` — trajectoire Eli 04/26 du run AIF de
+- `data/mc_eli_median_trajectory.json` : trajectoire Eli 04/26 du run AIF de
   référence (1000 tirages Monte Carlo, graine 42, horizon 2017–2200, cf. README
   racine) : série (année, compute effectif en OOM), dates et compute effectif
   des jalons, pente du taste par OOM et paramètre d'ancrage du taste.
 
 ## Source
 
-Calculateur AI-futures (modèle AIF), code transmis à titre privé — mécanisme
+Calculateur AI-futures (modèle AIF), code transmis à titre privé. Mécanisme
 détaillé et attribution : voir le README racine.

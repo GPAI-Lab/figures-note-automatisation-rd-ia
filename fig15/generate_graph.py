@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 15 — Poids de l'hypothèse Cobb-Douglas dans le modèle SIE.
+"""Figure 15. Poids de l'hypothèse Cobb-Douglas dans le modèle SIE.
 
 Lit les données de data/, écrit fig15_acceleration_cd_vs_ces.png. Méthode et provenance : README.md.
 """

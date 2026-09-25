@@ -1,4 +1,4 @@
-# Figure 8 — Part des trajectoires atteignant la borne AGI-SC avant 2030
+# Figure 8. Part des trajectoires atteignant la borne AGI-SC avant 2030
 
 Proportion de trajectoires Monte Carlo franchissant la borne AGI-SC avant 2030,
 pour les modèles GATE, AIF et SIE (1000 trajectoires chacun). C'est la lecture
@@ -17,7 +17,7 @@ python generate_graph.py    # -> fig08_part_avant_2030_sar.png et .svg
 ## Données
 
 - `data/gate_mc_summary_v6.csv`, `data/aif_mceli_milestones.npz`,
-  `data/sie_davidson_sar.npz` — identiques octet à octet à ceux de la
+  `data/sie_davidson_sar.npz` : identiques octet à octet à ceux de la
   [figure 7](../fig07/README.md), qui en détaille la provenance (le dossier
   reste autonome).
 
@@ -28,5 +28,5 @@ avant 2030.
 
 Modèles GATE (Epoch AI, <https://epoch.ai/gate>), AIF (calculateur AI-futures,
 code privé) et SIE (Davidson & Houlden,
-<https://github.com/thoulden/Accelerated_AI_Progress>) — attribution : voir le
+<https://github.com/thoulden/Accelerated_AI_Progress>). Attribution : voir le
 README racine.

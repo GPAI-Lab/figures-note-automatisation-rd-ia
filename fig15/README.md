@@ -1,4 +1,4 @@
-# Figure 15 — Poids de l'hypothèse Cobb-Douglas dans le modèle SIE
+# Figure 15. Poids de l'hypothèse Cobb-Douglas dans le modèle SIE
 
 Probabilité que l'accélération maximale du progrès sur 12 mois glissants
 atteigne au moins ×N, pour trois bras du modèle SIE (1000 trajectoires
@@ -28,7 +28,7 @@ python generate_graph.py    # -> fig15_acceleration_cd_vs_ces.png
 
 ## Données
 
-- `data/acceleration_max_12m.npz` — bit-identique au fichier de `fig14/data/`
+- `data/acceleration_max_12m.npz` : bit-identique au fichier de `fig14/data/`
   (schéma des champs : README de `fig14`) ; contient aussi le quatrième bras
   (CES à calcul figé), non tracé ici. Régénérable à l'identique par
   [`moteur/genere_donnees.py`](moteur/).
@@ -40,5 +40,5 @@ Valeurs clés : la part de trajectoires au-delà de ×5 passe d'environ 50 % à
 ## Source
 
 Modèle SIE de Tom Davidson et Tom Houlden, Forethought, août 2025
-(<https://github.com/thoulden/Accelerated_AI_Progress>) — attribution : voir le
+(<https://github.com/thoulden/Accelerated_AI_Progress>). Attribution : voir le
 README racine.

@@ -1,4 +1,4 @@
-# Figure 11 — Gel des capacités de R&D de l'IA à leur niveau de mi-2026
+# Figure 11. Gel des capacités de R&D de l'IA à leur niveau de mi-2026
 
 Dates de franchissement de la borne AGI-SC (jalon TED-AI) sur les
 1000 trajectoires du run AIF de référence : baseline contre bras contrefactuel
@@ -19,7 +19,7 @@ l'échelle native du jalon (croisement du seuil en σ, interpolation
 log-espace) ; les trajectoires plafonnant sous le seuil jusqu'en 2200 sont
 censurées.
 
-Le gel n'isole donc qu'un des deux canaux d'accélération du modèle — la
+Le gel n'isole donc qu'un des deux canaux d'accélération du modèle : la
 qualité des expériences choisies (taste), pas la quantité de travail de
 programmation. L'écart de cinq ans mesure ce canal ; le franchissement malgré
 le gel montre que l'autre canal suffit, plus tard. Trajectoires n'aboutissant
@@ -33,7 +33,7 @@ python make_figure.py    # -> fig11_taste_freeze_wisker_sdnative_full1000.png
 
 ## Données
 
-- `data/taste_freeze_results_sdnative_mc_eli.json` — 1000 entrées (graine 42) :
+- `data/taste_freeze_results_sdnative_mc_eli.json` : 1000 entrées (graine 42) :
   `sample_id`, `t_ted_base` (année décimale, `null` = jamais avant 2200) et,
   pour les 879 trajectoires dont la baseline franchit la borne, `t_frozen`
   (`null` = censurée), `censored`, `delay`, `freeze_taste`, `ec_target`.
@@ -43,5 +43,5 @@ d'écart.
 
 ## Source
 
-Modèle AIF (calculateur AI-futures, code privé) — attribution : voir le README
+Modèle AIF (calculateur AI-futures, code privé). Attribution : voir le README
 racine.

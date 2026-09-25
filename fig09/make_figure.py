@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 9 — Baromètre des politiques de gel du compute (modèle AIF).
+"""Figure 9. Baromètre des politiques de gel du compute (modèle AIF).
 
 Lit les données de data/, écrit fig09_policy_barometer.png. Méthode et provenance : README.md.
 """

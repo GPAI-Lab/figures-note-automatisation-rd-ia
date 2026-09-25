@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 3 — Radars de capacités posés sur une trajectoire de R&D en IA.
+"""Figure 3. Radars de capacités posés sur une trajectoire de R&D en IA.
 
 Lit les données de data/, écrit fig03_radars_trajectoire.png. Méthode et provenance : README.md.
 """
@@ -253,7 +253,7 @@ CAPTION_LINES = {
 CAPTION_ARTISTS = []
 
 def colored_caption(x, y, lines, fontsize=None, halign="center", valign="top"):
-    """Paragraphe multi-lignes multicolore, ancré en coordonnées DONNÉES — pas en
+    """Paragraphe multi-lignes multicolore, ancré en coordonnées DONNÉES, pas en
     fraction de figure, que savefig(bbox_inches) laisserait en place au recadrage."""
     fontsize = _pt(fig, "secondaire") if fontsize is None else fontsize
     line_boxes = []

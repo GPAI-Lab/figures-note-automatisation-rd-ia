@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 19 — Répartition de la production mondiale (GATE, scénario de référence).
+"""Figure 19. Répartition de la production mondiale (GATE, scénario de référence).
 
 Lit les données de data/, écrit fig19_repartition_production_gate.png. Méthode et provenance : README.md.
 """

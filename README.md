@@ -1,4 +1,4 @@
-# Figures — Automatisation de la R&D en IA
+# Figures : automatisation de la R&D en IA
 
 Données et scripts reproduisant les figures quantitatives des travaux du GPAI
 Policy Lab sur l'automatisation de la R&D en IA. Chaque figure a son dossier :
@@ -19,8 +19,8 @@ provenance, valeurs clés).
 | [`fig14/`](fig14/) | Le modèle SIE dans son état initial : accélération maximale sur 12 mois (histogramme) | `generate_graph.py` |
 | [`fig15/`](fig15/) | Poids de l'hypothèse Cobb-Douglas dans le modèle SIE : Cobb-Douglas vs CES (barres groupées) | `generate_graph.py` |
 | [`fig17/`](fig17/) | Capacités en R&D des systèmes d'IA le long des trajectoires : médiane et 20 trajectoires (courbes) | `generate_graph.py` |
-| [`fig19/`](fig19/) | Répartition de la production mondiale, modèle GATE — scénario de référence (aires empilées) | `generate_graph.py` |
-| [`fig20/`](fig20/) | Répartition de la production mondiale, modèle GATE — croyances conservatrices (aires empilées) | `generate_graph.py` |
+| [`fig19/`](fig19/) | Répartition de la production mondiale, modèle GATE, scénario de référence (aires empilées) | `generate_graph.py` |
+| [`fig20/`](fig20/) | Répartition de la production mondiale, modèle GATE, croyances conservatrices (aires empilées) | `generate_graph.py` |
 
 ## Reproduire
 
@@ -37,19 +37,19 @@ relancée, aucun accès réseau, la figure est reproduite à l'identique.
 Les figures s'appuient sur les sorties de modèles dont le code n'est pas
 redistribué ici :
 
-- **AIF** (calculateur AI-futures) — code transmis à titre privé, seules les
+- **AIF** (calculateur AI-futures) : code transmis à titre privé, seules les
   sorties sont publiées. Toutes les figures AIF utilisent le **même run de
   référence** : 1000 simulations Monte Carlo, horizon 2017–2200, graine 42,
-  dont 879 atteignent le jalon TED-AI — les médianes sont comparables d'une
+  dont 879 atteignent le jalon TED-AI ; les médianes sont comparables d'une
   figure à l'autre. Configuration d'échantillonnage :
   [`modeles/sampling_config_eli-04-02-26.yaml`](modeles/sampling_config_eli-04-02-26.yaml).
 - **SIE** (Davidson & Houlden,
-  <https://github.com/thoulden/Accelerated_AI_Progress>) — trajectoires
+  <https://github.com/thoulden/Accelerated_AI_Progress>) : trajectoires
   générées avec ce code (graine fixée, paramètres dans les README de figures).
   Exception : `fig14` et `fig15` reposent sur une réimplémentation
   indépendante, publiée dans [`fig15/moteur/`](fig15/moteur/), qui régénère
   leur npz à l'identique.
-- **GATE** (Epoch AI, <https://epoch.ai/gate>) — seules les sorties sont
+- **GATE** (Epoch AI, <https://epoch.ai/gate>) : seules les sorties sont
   publiées, configuration « v6 » (t0 = 2026, horizon 50 ans) spécifiée dans
   [`modeles/parametres_gate_v6.md`](modeles/parametres_gate_v6.md) : un run de
   1000 simulations (`fig07`, `fig08`, `fig12`) et deux simulations uniques
@@ -85,7 +85,7 @@ La boucle, à chaque pas :
 4. Calcul d'expérimentation (rendement décroissant) et travail de
    programmation se combinent en une seconde CES, multipliée par le taste :
    c'est `RS'(t)`.
-5. Progrès logiciel : `r × RS'(t) / RS(t)` — les idées faciles s'épuisent.
+5. Progrès logiciel : `r × RS'(t) / RS(t)` (les idées faciles s'épuisent).
 6. `dP/dt` = progrès logiciel + croissance exogène du compute d'entraînement.
 
 En parallèle, le modèle suit l'horizon de tâche (type METR) : 69,9 minutes
@@ -97,7 +97,7 @@ début 2026, chaque doublement coûtant une fraction fixe du précédent (média
 | **AC** | seuil d'horizon de tâche franchi |
 | **SAR** | taste = meilleur chercheur humain (3,09 σ), et AC atteint |
 | SIAR | 3 × cet écart-type |
-| **TED-AI** — la borne **AGI-SC** | base + `ted_ai_m2b` × 3,09 σ |
+| **TED-AI** (borne **AGI-SC**) | base + `ted_ai_m2b` × 3,09 σ |
 | ASI | base + (`ted_ai_m2b` + 2) × 3,09 σ, soit deux crans au-dessus de TED-AI |
 
 La base vaut 3,09 σ, sauf si le taste de l'IA atteint ce niveau avant AC : la
@@ -111,10 +111,10 @@ vaut AGI-SC se représente par une bande, non par un trait. Le run tire
 ## Licence
 
 - **Code** (scripts Python) : [MIT](LICENSE).
-- **Données et figures** (`fig*/data/`, `.png`) : [CC BY 4.0](LICENSE-DATA) —
-  attribution suggérée : « Figure : GPAI Policy Lab, CC BY 4.0 —
+- **Données et figures** (`fig*/data/`, `.png`) : [CC BY 4.0](LICENSE-DATA) ;
+  attribution suggérée : « Figure : GPAI Policy Lab, CC BY 4.0,
   gpaipolicylab.org ».
 
 La licence porte sur le travail original du GPAI Policy Lab ; elle ne couvre
-ni les modèles tiers (AIF, SIE, GATE) ni les sources de la figure 1 — toute
+ni les modèles tiers (AIF, SIE, GATE) ni les sources de la figure 1 : toute
 réutilisation doit aussi créditer le modèle ou la source d'origine.

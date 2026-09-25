@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 14 — Le modèle SIE dans son état initial : accélération max sur 12 mois.
+"""Figure 14. Le modèle SIE dans son état initial : accélération max sur 12 mois.
 
 Lit les données de data/, écrit fig14_acceleration_sie_initial.png. Méthode et provenance : README.md.
 """

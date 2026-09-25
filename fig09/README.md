@@ -1,4 +1,4 @@
-# Figure 9 — Baromètre des politiques de gel du compute
+# Figure 9. Baromètre des politiques de gel du compute
 
 Répartition des trajectoires Monte Carlo du modèle AIF par année d'arrivée
 AGI-SC (équivalent TED-AI), ensemble de paramètres Eli 04/26. Une barre empilée
@@ -18,7 +18,7 @@ python make_figure.py    # -> fig09_policy_barometer.png
 
 ## Données
 
-- `data/policy_barometer_data_mceli.json` — temps d'arrivée AGI-SC (année
+- `data/policy_barometer_data_mceli.json` : temps d'arrivée AGI-SC (année
   décimale, `null` = jamais atteint avant 2200) des 1000 trajectoires de chaque
   scénario (`baseline` + `frozen` `2028`…`2031`), extraits de runs du
   calculateur AI-futures reprenant les tirages du run de référence (graine 42).
@@ -28,5 +28,5 @@ de trajectoires atteignant AGI-SC avant 2035.
 
 ## Source
 
-Modèle AIF (calculateur AI-futures, code privé) — attribution : voir le README
+Modèle AIF (calculateur AI-futures, code privé). Attribution : voir le README
 racine.

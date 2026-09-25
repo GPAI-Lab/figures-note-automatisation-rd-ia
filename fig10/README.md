@@ -1,4 +1,4 @@
-# Figure 10 — Research taste de l'IA en valeur absolue
+# Figure 10. Research taste de l'IA en valeur absolue
 
 Trajectoires temporelles (2026 → 2070) du *research taste* de l'IA du modèle
 AIF, en multiplicateur par rapport au chercheur moyen (échelle log ; l'unité du
@@ -20,7 +20,7 @@ python make_figure.py    # -> fig10_taste_absolute.png
 
 ## Données
 
-- `data/taste_mceli.npz` — extrait du run AIF de référence (1000 trajectoires,
+- `data/taste_mceli.npz` : extrait du run AIF de référence (1000 trajectoires,
   graine 42, horizon 2017–2200). Champs : `times` (grille commune, 1831 pas),
   `ai_research_taste` (1000×1831, multiplicateur vs chercheur moyen),
   `ai_research_taste_slope` (pente tirée par trajectoire, base des terciles),
@@ -35,5 +35,5 @@ Valeurs clés : terciles p33 ≈ 1,42 et p66 ≈ 2,84 SD par année de progrès
 
 ## Source
 
-Modèle AIF (calculateur AI-futures, code privé) — attribution : voir le README
+Modèle AIF (calculateur AI-futures, code privé). Attribution : voir le README
 racine.

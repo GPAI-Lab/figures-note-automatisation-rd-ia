@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 11 — Gel du research taste à mi-2026 : dates AGI-SC, baseline vs gelé.
+"""Figure 11. Gel du research taste à mi-2026 : dates AGI-SC, baseline vs gelé.
 
 Lit les données de data/, écrit fig11_taste_freeze_wisker_sdnative_full1000.png. Méthode et provenance : README.md.
 """

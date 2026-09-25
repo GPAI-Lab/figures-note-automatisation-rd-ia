@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 10 — Research taste de l'IA : terciles de progression et seuil AGI-SC.
+"""Figure 10. Research taste de l'IA : terciles de progression et seuil AGI-SC.
 
 Lit les données de data/, écrit fig10_taste_absolute.png. Méthode et provenance : README.md.
 """

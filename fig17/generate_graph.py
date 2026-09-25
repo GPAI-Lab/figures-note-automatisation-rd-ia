@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 17 — Capacités en R&D des systèmes d'IA le long des trajectoires.
+"""Figure 17. Capacités en R&D des systèmes d'IA le long des trajectoires.
 
 Lit les données de data/, écrit fig17_trajectoires_capacites_rd.png. Méthode et provenance : README.md.
 """

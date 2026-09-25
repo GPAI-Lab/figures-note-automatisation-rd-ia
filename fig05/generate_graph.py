@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 5 — Accélération maximale sur 1 an : modèle AIF vs modèle SIE.
+"""Figure 5. Accélération maximale sur 1 an : modèle AIF vs modèle SIE.
 
 Lit les données de data/, écrit fig05_accel_max_aif_sie.png. Méthode et provenance : README.md.
 """

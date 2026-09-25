@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 7 — Date d'atteinte de la borne AGI-SC : modèles GATE, AIF et SIE.
+"""Figure 7. Date d'atteinte de la borne AGI-SC : modèles GATE, AIF et SIE.
 
 Lit les données de data/, écrit fig07_gate_aif_sie_sar.png. Méthode et provenance : README.md.
 """

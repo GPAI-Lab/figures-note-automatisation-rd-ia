@@ -1,4 +1,4 @@
-# Paramétrisation du modèle GATE — configuration « v6 »
+# Paramétrisation du modèle GATE, configuration « v6 »
 
 Ce document spécifie, paramètre par paramètre, la configuration « v6 » du
 modèle [GATE](https://epoch.ai/gate) (Epoch AI) dont sortent les données GATE
@@ -81,7 +81,7 @@ configuration).
 | `beliefs.train_reqs_beliefs` | {'36.5': 1} |
 
 Note : `automation.max_fracs` et `beliefs.train_reqs_beliefs` sont reconstruits
-à chaque tirage (`{train_reqs échantillonné : 1}`) — leur valeur de
+à chaque tirage (`{train_reqs échantillonné : 1}`) : leur valeur de
 configuration est sans effet en Monte Carlo. Pour `fig20`, seules changent les
 croyances du planificateur sur le plafond d'automatisation (95 % de
 probabilité d'un plafond à 20 % des tâches, mises à jour en cours de

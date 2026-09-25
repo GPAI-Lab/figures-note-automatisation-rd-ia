@@ -1,4 +1,4 @@
-# Figure 14 — Le modèle SIE dans son état initial
+# Figure 14. Le modèle SIE dans son état initial
 
 Probabilité que l'accélération maximale du progrès sur une fenêtre glissante de
 12 mois atteigne au moins ×N, sous le modèle SIE tel que publié (Cobb-Douglas,
@@ -15,7 +15,7 @@ python generate_graph.py    # -> fig14_acceleration_sie_initial.png
 
 ## Données
 
-- `data/acceleration_max_12m.npz` — accélération maximale sur 12 mois de
+- `data/acceleration_max_12m.npz` : accélération maximale sur 12 mois de
   1000 trajectoires (graine 42), pour quatre séries appariées. Champs :
   `cobb_douglas_compute000` (la série tracée), `cobb_douglas_compute025`,
   `ces_compute025`, `ces_compute000` (tracées en `fig15`), et les scalaires
@@ -24,7 +24,7 @@ python generate_graph.py    # -> fig14_acceleration_sie_initial.png
   multiples ×N).
 
 Les trajectoires proviennent d'une **réimplémentation indépendante** du modèle
-SIE — le code d'origine ne permet pas la comparaison de fonctions de recherche —,
+SIE (le code d'origine ne permet pas la comparaison de fonctions de recherche),
 corrigée sur deux points, et reproduisant l'original à environ quatre points
 près aux seuils élevés. Ce moteur est publié dans
 [`../fig15/moteur/`](../fig15/moteur/), qui documente les équations, les deux
@@ -36,5 +36,5 @@ au-delà de ×5, ≈1/5 au-delà de ×10, ≈1/10 sans accélération.
 ## Source
 
 Modèle SIE de Tom Davidson et Tom Houlden, Forethought, août 2025
-(<https://github.com/thoulden/Accelerated_AI_Progress>) — attribution : voir le
+(<https://github.com/thoulden/Accelerated_AI_Progress>). Attribution : voir le
 README racine.
