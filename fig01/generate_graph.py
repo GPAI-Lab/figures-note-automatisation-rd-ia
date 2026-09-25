@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Figure 1 — Frontière ELO humaine et machine aux échecs.
+"""Figure 1. Frontière Elo humaine et machine aux échecs.
 
-Lit les données de data/, écrit fig01_chess_elo.png. Méthode et provenance : README.md.
+Lit les données de data/, écrit fig01_chess_elo.png et .svg. Méthode et provenance : README.md.
 """
 import json, os
 import numpy as np
@@ -14,10 +14,10 @@ import matplotlib.ticker
 # ── Charte graphique ─────────────────────────────────────────────────────────
 
 BLEU_TEXTE  = "#031b3d"
-BLEU_TRAIT  = "#08345a"
 FOND        = "#fcfdfe"
 GRILLE      = "#c6d6e6"
-BLEU_MOYEN  = "#1b56a2"
+BLEU_CLAIR  = "#4f86c6"
+BLEU_MARINE = "#012a4d"
 GRIS_CLAIR  = "#a3b2bf"
 GRIS        = "#5d7990"
 
@@ -31,6 +31,7 @@ CORPS = dict(axe=18, graduation=16, categorie=16, legende=16, annotation=16,
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 plt.rcParams["pdf.fonttype"] = 42
+plt.rcParams["svg.hashsalt"] = "fig01"   # identifiants SVG stables
 
 
 def _pt(fig, role):
@@ -74,9 +75,10 @@ def _credit(fig):
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data", "frontiere_echecs_humain_machine.json")
+OUT  = os.path.join(HERE, "fig01_chess_elo.png")
 
-COL_HUM = BLEU_MOYEN
-COL_IA  = BLEU_TRAIT
+COL_HUM = BLEU_CLAIR
+COL_IA  = BLEU_MARINE
 BG      = FOND
 
 EST_TYPES = {"estimation", "estimé"}
@@ -101,73 +103,80 @@ def load_series(entries, year_key):
 
 
 def draw_frontier(ax, x, e, est, color):
-    """Trace la ligne en trait plein, puis les marqueurs."""
-    ax.plot(x, e, color=color, linewidth=3.5, linestyle="solid", zorder=3)
+    """Trace la ligne, puis les marqueurs (pleins = mesurés, creux = estimés)."""
+    ax.plot(x, e, color=color, linewidth=2.8, solid_joinstyle="round",
+            solid_capstyle="round", zorder=3)
     m = ~est
-    ax.scatter(x[m], e[m], color=color, s=55, zorder=5, alpha=0.85)
-    ax.scatter(x[est], e[est], s=55, zorder=5,
-               facecolors=BG, edgecolors=color, linewidths=1.8)
+    ax.scatter(x[m], e[m], s=85, zorder=5, facecolors=color,
+               edgecolors=BG, linewidths=1.2)
+    ax.scatter(x[est], e[est], s=60, zorder=5, facecolors=BG,
+               edgecolors=color, linewidths=2.0)
 
 
 def main():
-    data = json.load(open(DATA))
+    data = json.load(open(DATA, encoding="utf-8"))
     xh, eh, esth = load_series(data["frontiere_humaine"], "periode")
     xm, em, estm = load_series(data["frontiere_machine"], "annee")
-
-    XLIM = (1850, 2040)
-    YLIM = (-10, 3800)
 
     fig, ax = plt.subplots(figsize=(13, 7))
 
     draw_frontier(ax, xh, eh, esth, COL_HUM)
     draw_frontier(ax, xm, em, estm, COL_IA)
 
-    ax.text(1900, 2880, "frontière de la performance humaine",
+    # Étiquettes directes des deux séries
+    ax.text(1862, 2760, "Frontière de la performance humaine",
             color=COL_HUM, fontsize=_pt(fig, "annotation"), fontweight="bold",
             va="bottom", ha="left", zorder=6)
-    ax.text(1948, 825, "frontière de la performance IA",
-            rotation=45, rotation_mode="anchor", color=COL_IA,
-            fontsize=_pt(fig, "annotation"),
-            fontweight="bold", va="bottom", ha="left", zorder=6)
+    ax.text(1972, 1250, "Frontière de la\nperformance IA",
+            color=COL_IA, fontsize=_pt(fig, "annotation"), fontweight="bold",
+            va="center", ha="left", linespacing=1.25, zorder=6)
 
     def idx(x, target):
         return int(np.argmin(np.abs(x - target)))
 
     def annot(text, xy, xytext, color):
         ax.annotate(text, xy=xy, xytext=xytext, ha="center", va="center",
-                    fontsize=_pt(fig, "secondaire"), fontweight="bold",
-                    color=color, zorder=8,
-                    bbox=dict(boxstyle="round,pad=0.35", fc=BG, ec=color,
-                              lw=1.3, alpha=0.96),
-                    arrowprops=dict(arrowstyle="-|>", color=color, lw=1.8,
-                                    shrinkA=4, shrinkB=5))
+                    fontsize=_pt(fig, "secondaire"), color=ENCRE,
+                    linespacing=1.35, zorder=8,
+                    bbox=dict(boxstyle="round,pad=0.45", fc=BG, ec=color,
+                              lw=1.2),
+                    arrowprops=dict(arrowstyle="-|>", color=color, lw=1.4,
+                                    shrinkA=0, shrinkB=7,
+                                    connectionstyle="arc3,rad=0"))
 
-    ih = idx(xh, 2014); annot(f"Magnus Carlsen\n2014 · {int(eh[ih])} Elo (record)",
-                              (xh[ih], eh[ih]), (2012, 1450), COL_HUM)
+    im = idx(xm, 1997)
+    annot(f"$\\bf{{Deep\\ Blue}}$ bat Kasparov\n1997 · {int(em[im])} Elo (estimé)",
+          (xm[im], em[im]), (1962, 3380), COL_IA)
+    ih = idx(xh, 2014)
+    annot(f"$\\bf{{Magnus\\ Carlsen}}$\n2014 · {int(eh[ih])} Elo (record)",
+          (xh[ih], eh[ih]), (2013, 2230), COL_HUM)
 
-    ax.plot([], [], color=ENCRE, marker="o", markersize=8, linestyle="none",
-            alpha=0.85, label="performances Elo mesurées")
-    ax.plot([], [], color=ENCRE, marker="o", markersize=8, linestyle="none",
-            markerfacecolor=BG, markeredgewidth=1.8, label="valeurs estimées")
+    # Légende : codage mesuré / estimé, commun aux deux séries
+    ax.scatter([], [], s=85, facecolors=GRIS, edgecolors=BG, linewidths=1.2,
+               label="performance Elo mesurée")
+    ax.scatter([], [], s=60, facecolors=BG, edgecolors=GRIS, linewidths=2.0,
+               label="valeur estimée")
 
-    _style_axes(ax)
+    _style_axes(ax, grille="y")
     ax.set_xlabel("Année", fontsize=_pt(fig, "axe"), fontweight="bold",
                   color=ENCRE, labelpad=10)
-    ax.set_ylabel("niveau de jeu (score ELO)", fontsize=_pt(fig, "axe"),
-                  fontweight="bold", color=ENCRE, labelpad=10)
-    ax.set_xlim(*XLIM); ax.set_ylim(*YLIM)
-    ax.set_xticks(list(range(1850, 2031, 25)))
-    ax.tick_params(axis="x", labelrotation=45)
+    ax.set_ylabel("Niveau de jeu (score Elo)", fontsize=_pt(fig, "axe"),
+                  fontweight="bold", color=ENCRE, labelpad=12)
+    ax.set_xlim(1828, 2036)
+    ax.set_ylim(500, 3850)
+    ax.set_xticks(list(range(1850, 2026, 25)))
     ax.yaxis.set_major_locator(matplotlib.ticker.MultipleLocator(400))
-    ax.yaxis.set_minor_locator(matplotlib.ticker.MultipleLocator(200))
-    ax.tick_params(axis="y", which="minor", length=3, width=0.8)
-    _style_legend(ax, loc="upper left")
+    ax.tick_params(axis="both", which="major", length=5, color=AXES)
+    _style_legend(ax, loc="upper left", scatterpoints=1)
 
     plt.tight_layout()
-    out = os.path.join(HERE, "fig01_chess_elo.png")
-    _credit(plt.gcf())
-    plt.savefig(out, dpi=150, bbox_inches="tight")
-    print(f"Sauvegardé : {out}")
+    _credit(fig)
+    svg = os.path.splitext(OUT)[0] + ".svg"
+    fig.savefig(OUT, dpi=150, bbox_inches="tight", facecolor=BG)
+    fig.savefig(svg, bbox_inches="tight", facecolor=BG,
+                metadata={"Date": None})
+    plt.close(fig)
+    print(f"Graphiques enregistrés : {os.path.basename(OUT)}, {os.path.basename(svg)}")
 
 
 if __name__ == "__main__":

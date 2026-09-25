@@ -6,16 +6,16 @@
     "definition_frontiere": "Chaque point dépasse toutes les valeurs antérieures de sa série, à une exception près : le point humain de 2026 (2823) n'est pas un record mais le niveau courant du n°1 mondial, ajouté pour montrer que la frontière humaine plafonne.",
     "avertissements": [
       "Côté humain : estimation Kaufman (qualité absolue) tant qu'il n'existe pas de FIDE, puis FIDE réel à partir de 1971. Raccord continu car l'échelle Kaufman est calibrée sur le FIDE.",
-      "Côté machine : USCF (tournois humains) ≤1989, estimation pour Deep Blue et AlphaZero, CCRL (moteur c. moteur) ≥2007 — trois échelles distinctes.",
+      "Côté machine : USCF (tournois humains) ≤1989, estimation pour Deep Blue et AlphaZero, CCRL (moteur c. moteur) ≥2007 : trois échelles distinctes.",
       "Les échelles humaine (FIDE/Kaufman, max 2882) et machine (CCRL, jusqu'à 3653) ne sont PAS directement comparables. Qualitativement, la machine rejoint le sommet humain vers 1997 (Deep Blue) et le dépasse nettement dès 2007 (Rybka).",
       "Le record humain (Carlsen, 2882 en 2014) n'est plus le niveau courant : le dernier point de la série (2823 en 2026) est en dessous. Le dernier segment de la frontière humaine est donc descendant."
     ],
     "sources": {
-      "Kaufman 2023": "Larry Kaufman, « Accuracy, Ratings, and GOATs », Chess.com, 2023 — https://www.chess.com/article/view/chess-accuracy-ratings-goat",
-      "FIDE": "Fédération internationale des échecs (FIDE), listes de classement officielles — https://ratings.fide.com",
-      "CCRL": "Computer Chess Rating Lists (CCRL), liste 40/15 — https://computerchess.org.uk/ccrl/",
-      "Wikipedia — Computer chess": "« Computer chess », Wikipedia — https://en.wikipedia.org/wiki/Computer_chess",
-      "Wikipedia — Deep Blue": "« Deep Blue (chess computer) », Wikipedia — https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+      "Kaufman 2023": "Larry Kaufman, « Accuracy, Ratings, and GOATs », Chess.com, 2023, https://www.chess.com/article/view/chess-accuracy-ratings-goat",
+      "FIDE": "Fédération internationale des échecs (FIDE), listes de classement officielles, https://ratings.fide.com",
+      "CCRL": "Computer Chess Rating Lists (CCRL), liste 40/15, https://computerchess.org.uk/ccrl/",
+      "Wikipedia, Computer chess": "« Computer chess », Wikipedia, https://en.wikipedia.org/wiki/Computer_chess",
+      "Wikipedia, Deep Blue": "« Deep Blue (chess computer) », Wikipedia, https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
       "Silver et al. 2018": "David Silver et al., « A general reinforcement learning algorithm that masters chess, shogi and Go through self-play », Science 362(6419), 2018 (arXiv:1712.01815)"
     }
   },
@@ -147,16 +147,16 @@
       "nom": "Turochamp (A. Turing / D. Champernowne)",
       "elo": 800,
       "type": "estimé",
-      "echelle": "—",
-      "source": "Wikipedia — Computer chess"
+      "echelle": "aucune",
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1957,
       "nom": "Programme de Bernstein (IBM 704)",
       "elo": 1000,
       "type": "estimé",
-      "echelle": "—",
-      "source": "Wikipedia — Computer chess"
+      "echelle": "aucune",
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1967,
@@ -164,7 +164,7 @@
       "elo": 1400,
       "type": "mesuré",
       "echelle": "USCF",
-      "source": "Wikipedia — Computer chess"
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1978,
@@ -172,7 +172,7 @@
       "elo": 2050,
       "type": "mesuré",
       "echelle": "USCF",
-      "source": "Wikipedia — Computer chess"
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1983,
@@ -180,7 +180,7 @@
       "elo": 2200,
       "type": "mesuré",
       "echelle": "USCF",
-      "source": "Wikipedia — Computer chess"
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1989,
@@ -188,15 +188,15 @@
       "elo": 2500,
       "type": "mesuré",
       "echelle": "USCF",
-      "source": "Wikipedia — Computer chess"
+      "source": "Wikipedia, Computer chess"
     },
     {
       "annee": 1997,
       "nom": "Deep Blue (IBM)",
       "elo": 2800,
       "type": "estimé",
-      "echelle": "—",
-      "source": "Wikipedia — Deep Blue"
+      "echelle": "aucune",
+      "source": "Wikipedia, Deep Blue"
     },
     {
       "annee": 2007,
@@ -227,7 +227,7 @@
       "nom": "AlphaZero (DeepMind)",
       "elo": 3450,
       "type": "estimé",
-      "echelle": "—",
+      "echelle": "aucune",
       "source": "Silver et al. 2018"
     },
     {
