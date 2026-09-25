@@ -5,6 +5,8 @@ Policy Lab sur l'automatisation de la R&D en IA. Chaque figure a son dossier :
 un script Python, ses données dans `data/`, un court README (reproduction,
 provenance, valeurs clés).
 
+La note : <https://gpaipolicylab.org/note-8>
+
 | Dossier | Figure | Script |
 |---|---|---|
 | [`fig01/`](fig01/) | Frontière ELO humaine et machine aux échecs (courbes, points-frontière) | `generate_graph.py` |
