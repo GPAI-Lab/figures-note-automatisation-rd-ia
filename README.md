@@ -1,4 +1,4 @@
-# Figures : automatisation de la R&D en IA
+# Figures de la note Automatisation de la R&D en IA
 
 Données et scripts reproduisant les figures quantitatives des travaux du GPAI
 Policy Lab sur l'automatisation de la R&D en IA. Chaque figure a son dossier :
