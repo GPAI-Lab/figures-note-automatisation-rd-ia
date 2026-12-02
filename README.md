@@ -114,9 +114,9 @@ vaut AGI-SC se représente par une bande, non par un trait. Le run tire
 
 - **Code** (scripts Python) : [MIT](LICENSE).
 - **Données et figures** (`fig*/data/`, `.png`) : [CC BY 4.0](LICENSE-DATA) ;
-  attribution suggérée : « Figure : GPAI Policy Lab, CC BY 4.0,
+  attribution suggérée : « Figure : GPAI Lab, CC BY 4.0,
   gpaipolicylab.org ».
 
-La licence porte sur le travail original du GPAI Policy Lab ; elle ne couvre
+La licence porte sur le travail original du GPAI Lab ; elle ne couvre
 ni les modèles tiers (AIF, SIE, GATE) ni les sources de la figure 1 : toute
 réutilisation doit aussi créditer le modèle ou la source d'origine.
